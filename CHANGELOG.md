@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- Use the current repository owner in all root GitHub Action examples while keeping the audited commit pin.
+
 ## [0.3.2] - 2026-09-19
 
 ### Fixed
