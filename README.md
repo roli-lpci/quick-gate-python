@@ -248,7 +248,9 @@ The current root action dependencies run on Node.js 24. GitHub-hosted runners ar
 
 The repository ships the root Marketplace action at [`action.yml`](action.yml) and a copyable example at [`.github/workflows/example-usage.yml`](.github/workflows/example-usage.yml). Pin the root action to this currently audited immutable commit:
 
-`hermes-labs-ai/quick-gate-python@aef81b5e832f98aaef02b0a1f64f8eed277e92f1`
+`roli-lpci/quick-gate-python@aef81b5e832f98aaef02b0a1f64f8eed277e92f1`
+
+Use the current repository owner in existing `uses:` entries copied from older package docs. GitHub Actions resolves action names without following repository redirects. [GitHub Actions reference](https://docs.github.com/en/actions/reference/workflows-and-actions/reusing-workflow-configurations)
 
 ~~~yaml
 name: "Example: PyGate Quality Gates"
@@ -267,7 +269,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0
-      - uses: hermes-labs-ai/quick-gate-python@aef81b5e832f98aaef02b0a1f64f8eed277e92f1
+      - uses: roli-lpci/quick-gate-python@aef81b5e832f98aaef02b0a1f64f8eed277e92f1
         with:
           mode: canary
           python-version: "3.12"
@@ -298,7 +300,7 @@ permissions:
   pull-requests: write
 
 steps:
-  - uses: hermes-labs-ai/quick-gate-python@aef81b5e832f98aaef02b0a1f64f8eed277e92f1
+  - uses: roli-lpci/quick-gate-python@aef81b5e832f98aaef02b0a1f64f8eed277e92f1
     with:
       mode: canary
       python-version: "3.12"
